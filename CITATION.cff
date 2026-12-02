@@ -8,8 +8,8 @@ authors:
 repository-code: "https://github.com/yogyam/craft-arena-bench"
 url: "https://yogyam.github.io/craft-arena-bench/"
 license: MIT
-version: 0.0.1
-date-released: "2026-10-04"
+version: 0.1.0
+date-released: "2026-12-02"
 keywords:
   - benchmark
   - decision models

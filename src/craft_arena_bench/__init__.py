@@ -1,6 +1,6 @@
 """CraftArenaBench: an AI-vs-AI benchmark for Minecraft decision models."""
 
-__version__ = "0.0.1"
+__version__ = "0.1.0"
 
 # Bumped when what a model is told, the action lists, the tier budgets, the late-answer
 # rules or the reflex layer change. A new interface version starts a new leaderboard.

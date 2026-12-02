@@ -2,7 +2,7 @@
 
 This is the contract between a model and the benchmark: what the model is told, what it can choose, how often it is asked, and what the body does on its own. Every bot on a leaderboard uses the same interface version.
 
-**Status: draft, before any code.** The main design choices were settled on 4 Oct 2026 and are marked *decided*; the rest is open to argument until stage 2 ends. Once code exists, the reference implementation is `src/craft_arena_bench/` and if this document and the code disagree, the code is right and this document has a bug.
+**Status: draft, implemented.** The main design choices were settled on 4 Oct 2026 and are marked *decided*; the rest is open to argument until stage 2 ends. The reference implementation is `src/craft_arena_bench/`; if this document and the code disagree, the code is right and this document has a bug.
 
 ## Summary
 
