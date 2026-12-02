@@ -21,7 +21,7 @@ def main(argv: list[str] | None = None) -> int:
     play = sub.add_parser("play", help="Play matches between two deciders on the local server")
     play.add_argument("--mode", default="sumo", choices=["sumo", "block_uhc"])
     play.add_argument(
-        "--a", default="house", help="'house', 'random', 'circler', or an endpoint URL such as http://127.0.0.1:9001"
+        "--a", default="house", help="'house', 'random', 'circler', 'rusher', or an endpoint URL such as http://127.0.0.1:9001"
     )
     play.add_argument("--b", default="random", help="same")
     play.add_argument("--tier", type=int, default=5, choices=sorted(TIERS))
@@ -111,7 +111,7 @@ def main(argv: list[str] | None = None) -> int:
         "--vs",
         action="append",
         default=None,
-        help="A fighter: 'house', 'random', 'circler', or name=URL[@hz] where hz is the fastest rate it can keep; repeat (default: house and random)",
+        help="A fighter: 'house', 'random', 'circler', 'rusher', or name=URL[@hz] where hz is the fastest rate it can keep; repeat (default: house and random)",
     )
     arena.add_argument(
         "--auto", action="store_true", help="Run the round-robin show by itself instead of waiting for !fight commands in chat"
@@ -131,7 +131,7 @@ def main(argv: list[str] | None = None) -> int:
         metavar="PLAYER",
         help="Instead: one match of PLAYER (already on the server) against --opponent",
     )
-    arena.add_argument("--opponent", default="house", help="Who the challenger fights: house, random, circler, or a URL")
+    arena.add_argument("--opponent", default="house", help="Who the challenger fights: house, random, circler, rusher, or a URL")
     arena.set_defaults(func=lambda a: asyncio.run(_arena(a)))
 
     site = sub.add_parser("build-site", help="Build the leaderboard website")

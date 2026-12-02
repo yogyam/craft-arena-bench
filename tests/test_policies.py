@@ -1,6 +1,6 @@
 from craft_arena_bench.arena import SumoArena
-from craft_arena_bench.policies import HouseSumo, RandomPolicy, make_policy
-from craft_arena_bench.state import SUMO_ACTIONS, build_request
+from craft_arena_bench.policies import POLICIES, HouseSumo, RandomPolicy, make_policy
+from craft_arena_bench.state import SUMO_ACTIONS, build_request, legal_actions
 from craft_arena_bench.tiers import tier
 
 
@@ -77,3 +77,17 @@ def test_make_policy():
     assert make_policy("house").name == "house-sumo"
     assert make_policy("random", 3).name == "random"
     assert make_policy("circler").decide(_req([0.5, -49, 0.5], [3.5, -49, 0.5])) == "strafe_right"
+    assert make_policy("rusher").decide(_req([0.5, -49, 0.5], [3.5, -49, 0.5])) == "rush"
+
+
+def test_baselines_only_choose_actions_that_are_always_legal():
+    # The circler and the rusher answer with one fixed action, and run in-process as house bots on every board.
+    # An action that a mode does not always offer would be an illegal answer and forfeit matches.
+    req = _req([0.5, -49, 0.5], [3.5, -49, 0.5])
+    empty_handed = {"self": {"inventory": {}, "pos": [0.5, -60.0, 0.5]}}
+    always_legal_in_uhc = legal_actions("block_uhc", empty_handed, None)
+    for name in ("circler", "rusher"):
+        choice = make_policy(name).decide(req)
+        assert choice in legal_actions("sumo", empty_handed, None), name
+        assert choice in always_legal_in_uhc, name
+    assert {"random", "house", "circler", "rusher"} <= set(POLICIES)

@@ -4,7 +4,7 @@ An entrant hosts one HTTPS endpoint that speaks [the interface](INTERFACE.md): `
 
 | Script | What it does | Use it for |
 |---|---|---|
-| `adapters/local_server.py` | Serves an in-process policy (`random`, `house`, `circler`) over HTTP, optionally with a fixed delay | Testing the harness; imitating a slow model with `--delay-ms` |
+| `adapters/local_server.py` | Serves an in-process policy (`random`, `house`, `circler`, `rusher`) over HTTP, optionally with a fixed delay | Testing the harness; imitating a slow model with `--delay-ms` |
 | `adapters/openai_compatible.py` | Asks a chat model behind any OpenAI-compatible API to pick an action from the `text` rendering | Any hosted model: OpenAI, Anthropic via a proxy, vLLM, llama.cpp server |
 | `adapters/ollama.py` | `openai_compatible.py` with a local Ollama's defaults | A local open-weight model on your laptop |
 | `adapters/router.py` | Serves several local endpoints under one address as `/<name>/health` and `/<name>/decide` | One tunnel for several bots |
