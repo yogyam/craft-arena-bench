@@ -1,0 +1,21 @@
+{
+  "name": "Rusher baseline",
+  "slug": "rusher-baseline",
+  "author": "CraftArenaBench",
+  "github": "yogyam",
+  "endpoint": "local:rusher",
+  "tiers": [
+    1,
+    2,
+    5
+  ],
+  "modes": [
+    "sumo",
+    "block_uhc"
+  ],
+  "interface_version": 1,
+  "submitted": "2026-12-02",
+  "description": "Always rushes: it closes on the opponent and swings in reach, with no thought for the edge, lava or arrows beyond the body's own reflexes. The simplest aggression. In-process, so its latency is zero.",
+  "homepage": "",
+  "house": true
+}
