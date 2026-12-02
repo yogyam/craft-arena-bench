@@ -4,6 +4,14 @@ Dates are when the change reached `main`. Versions of the interface and mode set
 
 ## Unreleased
 
+## 0.1.0 (2 Dec 2026)
+
+The first tagged version: both modes, the endpoint protocol, the scoring service, the leaderboard and the LAN demo, as used for the season 1 dry run.
+
+### Project (2 Dec 2026)
+- README reorganised around the replays, the leaderboard, a local quick start and a map of the repository. The status line now says what is true: the pipeline runs end to end and first results are published; outside submissions are not open yet. The tiers it names are the ones open in season 1 (1, 2 and 5 Hz).
+- Version 0.1.0 in the package and in `CITATION.cff`.
+
 ### Modes (12 Oct 2026)
 - Mode set version 2: Sumo's 60 s cap is decided by who stayed nearer the centre on average over the last ten seconds; within half a block it stays a draw. Every pair is replayed.
 
