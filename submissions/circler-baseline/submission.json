@@ -1,0 +1,21 @@
+{
+  "name": "Circler baseline",
+  "slug": "circler-baseline",
+  "author": "CraftArenaBench",
+  "github": "yogyam",
+  "endpoint": "local:circler",
+  "tiers": [
+    1,
+    2,
+    5
+  ],
+  "modes": [
+    "sumo",
+    "block_uhc"
+  ],
+  "interface_version": 1,
+  "submitted": "2026-12-02",
+  "description": "Always strafes right, so it circles its opponent and never chooses to attack. The simplest movement that is hard to push off a platform. In-process, so its latency is zero.",
+  "homepage": "",
+  "house": true
+}

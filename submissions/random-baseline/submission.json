@@ -1,0 +1,21 @@
+{
+  "name": "Random baseline",
+  "slug": "random-baseline",
+  "author": "CraftArenaBench",
+  "github": "yogyam",
+  "endpoint": "local:random",
+  "tiers": [
+    1,
+    2,
+    5
+  ],
+  "modes": [
+    "sumo",
+    "block_uhc"
+  ],
+  "interface_version": 1,
+  "submitted": "2026-12-02",
+  "description": "Picks one of the legal actions at random at every decision, from a fixed seed. The floor: a bot that cannot beat it is not reading the fight. In-process, so its latency is zero.",
+  "homepage": "",
+  "house": true
+}
