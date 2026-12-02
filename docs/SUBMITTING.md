@@ -2,7 +2,7 @@
 
 Three steps: host an endpoint, try it against the harness, open a pull request. Nothing of yours is downloaded or run by the project; the scoring service only calls your endpoint.
 
-> Submissions are not open yet. This page describes the flow as built; it is updated when the repository is public.
+> Submissions are not open yet. This page describes the flow as built.
 
 ## 1. Host an endpoint
 
