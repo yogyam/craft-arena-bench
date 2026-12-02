@@ -233,7 +233,7 @@ def render(manifests: dict[str, Manifest], documents: list[dict], flags: dict) -
             continue
         played = sum(1 for d in documents if (d["mode"], d["tier_hz"]) == (mode, hz))
         sections.append(
-            f'<h2 id="{board_name(mode, hz)}">{_e(MODE_NAMES[mode])} at {hz} decisions per second</h2>'
+            f'<h2 id="{board_name(mode, hz)}">{_e(MODE_NAMES[mode])} at {hz} {"decision" if hz == 1 else "decisions"} per second</h2>'
             f'<p class="lead">{len(rows)} bots, {played} pairs played, {MATCHES_PER_PAIR} matches per pair, half on each spawn side. '
             f"Rating is Bradley-Terry over points (a win is a point, a draw half) with a 95% bootstrap interval; shown after {MIN_OPPONENTS} opponents. "
             f"Latency is the endpoint's median answer time; late answers keep the previous intent.</p>"

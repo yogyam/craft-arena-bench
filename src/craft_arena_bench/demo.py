@@ -274,7 +274,7 @@ async def exhibition(
 async def challenge(
     username: str, mode: str, tier: Tier, opponent: str, results: Path, replay_dir: Path | None = None
 ) -> MatchResult:
-    """One match: the bot `opponent` (house, random, circler or a URL) against the person `username`, who must be on the server."""
+    """One match: the bot `opponent` (house, random, circler, rusher or a URL) against the person `username`, who must be on the server."""
     async with MatchRunner(mode=mode) as runner:
         ann = Announcer(runner.rcon)
         ann.setup()

@@ -72,6 +72,19 @@ class Circler:
         return "strafe_right"
 
 
+class Rusher:
+    """Always rushes. The simplest aggression: it closes and swings, and never thinks about the edge, lava or arrows.
+
+    A baseline, not a house bot proper: with the random bot and the circler it gives every board a floor, a pure
+    mover and a pure attacker to measure against, and enough opponents for ratings without anyone's endpoint.
+    """
+
+    name = "rusher"
+
+    def decide(self, request: dict) -> str:
+        return "rush"
+
+
 class HouseUhc:
     """The scripted Block UHC house bot, version 2.
 
@@ -121,6 +134,7 @@ POLICIES = {
     "random": lambda seed, mode: RandomPolicy(seed),
     "house": lambda seed, mode: HouseUhc() if mode == "block_uhc" else HouseSumo(),
     "circler": lambda seed, mode: Circler(),
+    "rusher": lambda seed, mode: Rusher(),
 }
 
 

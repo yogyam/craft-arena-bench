@@ -83,7 +83,7 @@ starts two bodies (`body/src/main.mjs`, one Node process per bot, websocket brid
 
 ## Endpoints
 
-`--a` and `--b` take a policy name (`house`, `random`, `circler`) or an endpoint URL. Reference endpoints live in `adapters/`; see [ADAPTERS.md](ADAPTERS.md).
+`--a` and `--b` take a policy name (`house`, `random`, `circler`, `rusher`) or an endpoint URL. Reference endpoints live in `adapters/`; see [ADAPTERS.md](ADAPTERS.md).
 
 ```bash
 python adapters/local_server.py --policy random --port 9001 --quiet &

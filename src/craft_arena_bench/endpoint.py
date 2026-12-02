@@ -188,7 +188,7 @@ def _check(choice: str, request: dict, latency_ms: float, budget_ms: int) -> Dec
 
 
 def make_decider(spec: str, seed: int = 0, mode: str = "sumo") -> Decider:
-    """`house`, `random`, `circler`, or an http(s) URL."""
+    """`house`, `random`, `circler`, `rusher`, or an http(s) URL."""
     if spec.startswith(("http://", "https://")):
         return EndpointDecider(spec)
     from .policies import make_policy

@@ -25,7 +25,7 @@
       matchEl.appendChild(o)
     })
     select(0)
-    status.textContent = d.replays.length + ' recorded match' + (d.replays.length === 1 ? '' : 'es') + ' of this pair. ' + d.mode + ', ' + d.tier_hz + ' decisions per second.'
+    status.textContent = d.replays.length + ' recorded match' + (d.replays.length === 1 ? '' : 'es') + ' of this pair. ' + d.mode + ', ' + d.tier_hz + (d.tier_hz === 1 ? ' decision' : ' decisions') + ' per second.'
   }).catch(function (e) { status.textContent = 'Could not load the replay: ' + e.message })
 
   function select (i) {

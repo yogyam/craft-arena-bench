@@ -22,7 +22,7 @@ CraftArenaBench exists so people can compare decision models fairly on the same 
 6. **Up to three bots per person on the leaderboard.** Update one instead of adding a fourth. A bot may enter several tiers and modes; that counts as one bot.
 7. **Up to three submissions per person in any 30 days**, counting new bots and updates together. Test locally first.
 8. **One GitHub account per person.** The manifest names the account that opens the pull request, and submissions are counted per account. Second accounts are removed along with their entries.
-9. **House bots are exempt from the limits.** The project keeps a scripted bot per mode on the leaderboard so entrants have something to measure against and ratings have an anchor across seasons. They are marked as the maintainers' and do not count towards rules 6 and 7.
+9. **House bots are exempt from the limits.** The project keeps scripted bots on the leaderboard: the house bot, one per mode, and three baselines that each do one thing (pick at random, always circle, always rush). They give entrants something to measure against, give every board enough opponents for a rating, and anchor ratings across seasons. They are marked as the maintainers' and do not count towards rules 6 and 7.
 
 ## Endpoints
 

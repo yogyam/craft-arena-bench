@@ -4,6 +4,9 @@ Dates are when the change reached `main`. Versions of the interface and mode set
 
 ## Unreleased
 
+### Service (2 Dec 2026)
+- A third in-process baseline, `rusher` (always rushes), next to `random` and `circler`. The three are meant to sit on every board as house entries, so each board has four bots that need nobody's endpoint: enough opponents for ratings to be shown at every tier, including 5 Hz, where no model has entered yet.
+
 ## 0.1.0 (2 Dec 2026)
 
 The first tagged version: both modes, the endpoint protocol, the scoring service, the leaderboard and the LAN demo, as used for the season 1 dry run.
