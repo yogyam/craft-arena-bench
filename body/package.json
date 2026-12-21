@@ -9,7 +9,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "mineflayer": "^4.39.0",
+    "mineflayer": "^4.39.1",
     "ws": "^8.18.0"
   },
   "scripts": {
